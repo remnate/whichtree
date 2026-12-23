@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "runId": "a8c6e093-6b2d-48fc-9384-b2e5d24d1073",
-  "recordedAt": "2026-11-25T12:43:18.025Z",
+  "runId": "a270e5f1-b237-4ba7-b501-e9ebc834e62b",
+  "recordedAt": "2026-12-23T22:38:50.854Z",
   "driver": "host-rpc",
   "scenario": "sequence",
   "runtime": {
@@ -9,9 +9,9 @@
     "node": "24.14.0",
     "platform": "linux",
     "arch": "x64",
-    "filesystem": "2.4.0",
-    "sdk": "1.32.2",
-    "git": "2.56.1",
+    "filesystem": "2.5.0",
+    "sdk": "1.32.3",
+    "git": "2.43.0",
     "codex": "0.171.0"
   },
   "tool": "read_text_file",
