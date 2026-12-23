@@ -1,0 +1,17 @@
+version: 2
+updates:
+  # Weekly pull requests for npm packages in package-lock.json.
+  # Minor and patch bumps arrive as one grouped PR to keep review small.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      npm-minor-and-patch:
+        update-types: [minor, patch]
+  # Weekly pull requests for the actions used in .github/workflows.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
