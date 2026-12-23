@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "runId": "1801c70b-2090-4943-a69d-6323c83d3a53",
-  "recordedAt": "2026-11-25T12:43:16.002Z",
+  "runId": "852d1a28-58a7-4c63-a845-1e10772e287b",
+  "recordedAt": "2026-12-23T22:38:46.765Z",
   "driver": "sdk-real-server",
   "scenario": "cold",
   "runtime": {
@@ -9,9 +9,9 @@
     "node": "24.14.0",
     "platform": "linux",
     "arch": "x64",
-    "filesystem": "2.4.0",
-    "sdk": "1.32.2",
-    "git": "2.56.1"
+    "filesystem": "2.5.0",
+    "sdk": "1.32.3",
+    "git": "2.43.0"
   },
   "tool": "read_text_file",
   "arguments": {

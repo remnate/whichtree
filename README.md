@@ -59,12 +59,12 @@ For local debugging, add `--private-trace NEW_FILE.jsonl` to capture the complet
 
 ## Measured compatibility
 
-Recorded on Linux x64 with Node 24.14.0, npm 11.21.0 and Git 2.56.1. The installed filesystem server was 2.4.0. Each link opens output from the production-installed tarball, run in a network namespace with external networking disabled. Earlier engineering trials supplied the protocol recipe. The rows below come from this implementation.
+Recorded on 2026-12-23 on Linux x64 with Node 24.14.0, npm 11.21.0 and Git 2.43.0. The installed filesystem server was 2.5.0. Each link opens output from the production-installed tarball, run in a network namespace with external networking disabled. Earlier engineering trials supplied the protocol recipe. The rows below come from this implementation. Every verdict matches the first recording (2026-11-25, SDK 1.32.2, filesystem server 2.4.0, Git 2.56.1), which stays in the Git history at commit 864b7a8.
 
 | Driver | Runtime | Recorded run |
 |---|---|---|
 | host-rpc | Codex 0.171.0 | [Retained thread and fresh launch](evidence/v0.1.0/host-sequence.json) · [cold fixed-A control](evidence/v0.1.0/host-cold-stale.json) |
-| sdk-real-server | JS SDK 1.32.2 | [Cold match](evidence/v0.1.0/sdk-cold.json) · [cold mismatch](evidence/v0.1.0/sdk-cold-stale.json) |
+| sdk-real-server | JS SDK 1.32.3 | [Cold match](evidence/v0.1.0/sdk-cold.json) · [cold mismatch](evidence/v0.1.0/sdk-cold-stale.json) |
 | fixture | Node filesystem | [Offline assertion suite](evidence/v0.1.0/demo.json) |
 
 The SDK offers empty client capabilities and captures its MCP handshake and roots requests. Codex exposes server inventory and startup notifications. Its inner client capabilities, negotiated MCP protocol and roots exchange are marked unknown. Multiple allowed directories, client-provided roots, semantic indexes, other hosts, other Codex versions and macOS need independent runs. [Codex protocol reference](https://github.com/openai/codex/blob/rust-v0.171.0/codex-rs/app-server/README.md)

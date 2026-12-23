@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "runId": "facf040d-a80e-4cb5-8815-a4377999460b",
-  "recordedAt": "2026-11-25T12:43:15.817Z",
+  "runId": "9c1d3080-952a-4c73-9196-293e76abfa94",
+  "recordedAt": "2026-12-23T22:38:46.204Z",
   "driver": "fixture",
   "scenario": "demo",
   "runtime": {
@@ -9,9 +9,9 @@
     "node": "24.14.0",
     "platform": "linux",
     "arch": "x64",
-    "filesystem": "2.4.0",
-    "sdk": "1.32.2",
-    "git": "2.56.1"
+    "filesystem": "2.5.0",
+    "sdk": "1.32.3",
+    "git": "2.43.0"
   },
   "tool": "read_text_file",
   "arguments": {

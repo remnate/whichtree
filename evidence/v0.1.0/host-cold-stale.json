@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "runId": "937a067a-d51a-4602-8e8e-05b2f0a8da35",
-  "recordedAt": "2026-11-25T12:43:16.900Z",
+  "runId": "73078076-340d-4329-b6aa-979063224e24",
+  "recordedAt": "2026-12-23T22:38:52.393Z",
   "driver": "host-rpc",
   "scenario": "cold-stale",
   "runtime": {
@@ -9,9 +9,9 @@
     "node": "24.14.0",
     "platform": "linux",
     "arch": "x64",
-    "filesystem": "2.4.0",
-    "sdk": "1.32.2",
-    "git": "2.56.1",
+    "filesystem": "2.5.0",
+    "sdk": "1.32.3",
+    "git": "2.43.0",
     "codex": "0.171.0"
   },
   "tool": "read_text_file",
@@ -41,6 +41,10 @@
       "event": "thread/start",
       "rpcId": 2,
       "cwd": "B"
+    },
+    {
+      "session": "cold",
+      "event": "probe/starting"
     },
     {
       "session": "cold",
