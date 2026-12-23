@@ -14,4 +14,13 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run test:package
-
+  audit:
+    # Fails the build when the lockfile resolves a dependency with a known
+    # high or critical advisory. Reads only package-lock.json, installs nothing.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.14.0
+      - run: npm audit --audit-level=high
